@@ -1,6 +1,27 @@
-Here is a list of features which are requested to implement some time.
+Here is a list of features which are requested to implement some time. As soon
+as we consider to start implementing one of them, we will create an issue for it.
+If there is already such an issue (which was closed), we will just re-open it.
+
+
+## Library
+
+- Add support for 3D models of packages
+- Add support for SPICE models of components and devices
+
+
+## Project
+
+- Add generic output generator (PDF/BOM/Gerber/... export via output jobs)
+
+
+## Schematic Editor
+
+- Add support for hierarchical sheets
+- Add support for buses
+
 
 ## Board Editor
 
+- Add 3D board viewer
 - [High frequency layout design](https://github.com/LibrePCB/LibrePCB/issues/137)
 
