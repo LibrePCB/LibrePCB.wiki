@@ -2,6 +2,12 @@ Here is a list of features which are requested to implement some time. As soon
 as we consider to start implementing one of them, we will create an issue for it.
 If there is already such an issue (which was closed), we will just re-open it.
 
+## General
+
+- Add a property editor to all editors, something like 
+  [QtPropertyBrowser](https://github.com/intbots/QtPropertyBrowser) or 
+  [QtnProperty](https://github.com/lexxmark/QtnProperty)
+
 
 ## Library
 
