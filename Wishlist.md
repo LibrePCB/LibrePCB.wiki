@@ -4,6 +4,8 @@ If there is already such an issue (which was closed), we will just re-open it.
 
 ## General
 
+- Add SPICE netlist export
+- Reverse engineering mode (from PCB to schematic)
 - Add a property editor to all editors, something like 
   [QtPropertyBrowser](https://github.com/intbots/QtPropertyBrowser) or 
   [QtnProperty](https://github.com/lexxmark/QtnProperty)
@@ -28,6 +30,6 @@ If there is already such an issue (which was closed), we will just re-open it.
 
 ## Board Editor
 
-- Add 3D board viewer
+- Add 3D board viewer and 3D file export
 - [High frequency layout design](https://github.com/LibrePCB/LibrePCB/issues/137)
 
