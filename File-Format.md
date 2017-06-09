@@ -52,3 +52,12 @@ For an example, see the new KiCAD [`.kicad_mod` format](https://github.com/cored
 - 2: Yes
 - 3: [Yes](https://en.wikipedia.org/wiki/Canonical_S-expressions), but looks ugly
 - 4: No, but trivial to implement
+
+## Custom format
+
+That would be the most flexible options, but we'd have to write our own parser (with potential for bugs and security issues). Also, no support from other languages, no syntax higlighting, etc.
+
+- 1: Yes
+- 2: Can be made simple
+- 3: Can be designed that way
+- 4: No, would have to be implemented
