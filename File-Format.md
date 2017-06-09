@@ -4,10 +4,10 @@ Many people have asked about other file formats, like JSON. We're open to change
 
 # Goals
 
-- 1: The format should work nicely with version control (so no binary formats)
-- 2: The format should be simple
-- 3: Ideally: There should be a canonical version of that file format, so that different generators will generate identical files
-- 4: Ideally: Libraries for this format should be available for various languages and systems
+- 1: The format MUST work nicely with version control (so no binary formats)
+- 2: The format SHOULD be simple
+- 3: There SHOULD be a canonical version of that file format, so that different generators will generate identical files
+- 4: Libraries for this format SHOULD be available for various languages and systems
 
 # Formats
 
@@ -30,3 +30,25 @@ Goals:
 - 2: Yes
 - 3: Not really
 - 4: Yes
+
+## YAML
+
+YAML is a superset of JSON. It is quite flexible, but that might make it less well-suited for a storage format (as opposed to a configuration format).
+
+Goals:
+
+- 1: Yes
+- 2: Differing opinions. Definitely less simple than JSON.
+- 3: No
+- 4: Yes
+
+## S-Expressions
+
+A format could be based on s-expressions as structure.
+
+For an example, see the new KiCAD [`.kicad_mod` format](https://github.com/coredump-ch/particle.pretty/blob/master/photon_p1.kicad_mod).
+
+- 1: Yes
+- 2: Yes
+- 3: [Yes](https://en.wikipedia.org/wiki/Canonical_S-expressions), but looks ugly
+- 4: No, but trivial to implement
