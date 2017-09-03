@@ -12,6 +12,7 @@ If there is already such an issue (which was closed), we will just re-open it.
 - Allow adding [SystemC](https://en.wikipedia.org/wiki/SystemC) code
   to components and provide an export of the whole schematic as SystemC
   code ([request](https://github.com/LibrePCB/LibrePCB/issues/168#issuecomment-310685919)).
+- [Multi-PCB Projects](https://github.com/LibrePCB/LibrePCB/issues/182) (e.g. to create mixed PCB panels)
 
 ## Library
 
