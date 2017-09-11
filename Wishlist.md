@@ -35,5 +35,6 @@ If there is already such an issue (which was closed), we will just re-open it.
 ## Board Editor
 
 - Add 3D board viewer and 3D file export
+- [Show placement annotations from schematic](https://github.com/LibrePCB/LibrePCB/issues/171#issuecomment-328637612)
 - [High frequency layout design](https://github.com/LibrePCB/LibrePCB/issues/137)
 
