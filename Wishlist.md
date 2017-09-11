@@ -29,6 +29,7 @@ If there is already such an issue (which was closed), we will just re-open it.
 
 - Add support for hierarchical sheets
 - Add support for buses
+- Indicate color of LEDs in the color of the symbol
 
 
 ## Board Editor
